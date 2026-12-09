@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07142d">
+    <meta name="description" content="A project overview of an inclusive equipment-catalogue prototype for theatre and arts organizations.">
+    <title>An equipment catalogue with more ways in | DCART 484</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#top" aria-label="Equipment catalogue project, home">
+          <span class="wordmark-mark" aria-hidden="true">EC</span>
+          <span>Equipment<br>Catalogue</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-toggle-icon" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="#project">Project</a>
+          <a href="#approach">Approach</a>
+          <a href="#accessibility">Accessibility</a>
+          <a href="#next-steps">Next steps</a>
+        </nav>
+
+        <button class="text-size-toggle" type="button" aria-pressed="false" aria-label="Use larger text">
+          <span aria-hidden="true">A+</span>
+          <span class="text-size-label">Larger text</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-inner page-width">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> DCART 484 · Inclusive design project</p>
+            <h1 id="hero-title">An equipment catalogue with <span>more ways in.</span></h1>
+            <p class="hero-lede">A design prototype for theatre and arts organizations: make equipment easier to find, availability easier to understand, and borrowing easier to navigate.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#project">Explore the project <span aria-hidden="true">↓</span></a>
+              <a class="text-link" href="https://www.figma.com/design/qxAIqVMeLf6JPPc4wyaHo4/CART484?node-id=2530-2431" target="_blank" rel="noreferrer">Open the Figma project <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="hero-note">A public overview of the final project. The catalogue itself is a prototype, not a live inventory service.</p>
+          </div>
+
+          <figure class="preview-card" aria-labelledby="preview-title" aria-describedby="preview-note">
+            <div class="preview-topline">
+              <div>
+                <p class="preview-kicker">A catalogue that adapts</p>
+                <h2 id="preview-title">Choose how to search</h2>
+              </div>
+              <span class="preview-mark" aria-hidden="true">01</span>
+            </div>
+
+            <div class="mode-switch" aria-label="Filter preview modes">
+              <button class="mode-button" type="button" data-mode="simple" aria-pressed="true" aria-controls="simple-preview">Simple</button>
+              <button class="mode-button" type="button" data-mode="advanced" aria-pressed="false" aria-controls="advanced-preview">Advanced</button>
+            </div>
+
+            <div class="preview-content" id="filter-preview">
+              <div class="filter-preview" id="simple-preview" aria-labelledby="simple-preview-title">
+                <h3 id="simple-preview-title">A few clear choices</h3>
+                <dl class="preview-fields">
+                  <div><dt>Equipment type</dt><dd>Choose a category</dd></div>
+                  <div><dt>When</dt><dd>Choose a month or week</dd></div>
+                  <div><dt>Availability</dt><dd>Show available items</dd></div>
+                </dl>
+                <div class="preview-footer"><span>Start with the essentials</span><span class="preview-arrow" aria-hidden="true">→</span></div>
+              </div>
+
+              <div class="filter-preview" id="advanced-preview" aria-labelledby="advanced-preview-title" hidden>
+                <h3 id="advanced-preview-title">More control when you need it</h3>
+                <dl class="preview-fields">
+                  <div><dt>Equipment types</dt><dd>Select one or more</dd></div>
+                  <div><dt>Date range</dt><dd>Choose exact dates</dd></div>
+                  <div><dt>Availability</dt><dd>Include or hide unavailable items</dd></div>
+                </dl>
+                <div class="preview-footer"><span>Refine your search</span><span class="preview-arrow" aria-hidden="true">→</span></div>
+              </div>
+            </div>
+            <p class="preview-note" id="preview-note">Illustrative preview. Search and inventory are not connected to live data.</p>
+            <p class="visually-hidden" id="mode-announcement" aria-live="polite" aria-atomic="true"></p>
+          </figure>
+        </div>
+        <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+      </section>
+
+      <section class="section project-section" id="project" aria-labelledby="project-title">
+        <div class="page-width project-grid">
+          <div class="section-heading">
+            <p class="eyebrow eyebrow-dark">01 / The project</p>
+            <h2 id="project-title">Finding the right equipment should not be the hard part.</h2>
+          </div>
+          <div class="project-copy">
+            <p class="section-lede">The project explores a public equipment catalogue for a performing-arts organization. Artists and small companies need to discover what is available, understand how to use it, and plan a request without getting lost in a complicated interface.</p>
+            <p>Our design work focused on the moments where that process can become difficult: filtering a large collection, choosing dates, reading availability, and correcting information in a form. The aim was a calm, readable experience that offers more than one way to complete a task.</p>
+            <div class="project-facts" aria-label="Project summary">
+              <div><span class="fact-number">01</span><span>Public catalogue concept</span></div>
+              <div><span class="fact-number">02</span><span>Simple and advanced filters</span></div>
+              <div><span class="fact-number">03</span><span>Accessible interaction patterns</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section figma-section" id="figma-preview" aria-labelledby="figma-title">
+        <div class="page-width">
+          <div class="figma-heading">
+            <p class="eyebrow eyebrow-dark">Explore the design</p>
+            <h2 id="figma-title">See the project in Figma</h2>
+            <p>Explore the presentation directly below. You can pan and zoom inside the window, or open the project in Figma.</p>
+          </div>
+          <div class="figma-frame-wrap">
+            <iframe
+              title="Interactive preview of the CART 484 final project in Figma"
+              src="https://embed.figma.com/design/qxAIqVMeLf6JPPc4wyaHo4/CART484?node-id=2530-2431&amp;embed-host=cart484-project-site&amp;theme=dark"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+          <p class="figma-fallback">If the preview does not load, <a href="https://www.figma.com/design/qxAIqVMeLf6JPPc4wyaHo4/CART484?node-id=2530-2431" target="_blank" rel="noreferrer">open the project in Figma</a>. The file’s sharing settings control who can view it.</p>
+        </div>
+      </section>
+
+      <section class="section approach-section" id="approach" aria-labelledby="approach-title">
+        <div class="page-width">
+          <div class="section-heading section-heading-wide">
+            <p class="eyebrow eyebrow-dark">02 / Design approach</p>
+            <h2 id="approach-title">Keep the choice. Remove the guesswork.</h2>
+            <p class="section-lede">The project developed through sketches, feedback, and repeated tests of how people might search and plan a loan.</p>
+          </div>
+
+          <div class="approach-grid">
+            <article class="approach-card approach-card-featured">
+              <span class="card-index">A</span>
+              <h3>Two levels of search</h3>
+              <p>A simple mode keeps the first step focused on a few essential choices. An advanced mode makes room for several equipment types, exact dates, and more availability options.</p>
+              <p class="card-note">People can begin with a short path and add detail when it helps.</p>
+            </article>
+            <article class="approach-card">
+              <span class="card-index">B</span>
+              <h3>More than one way to choose dates</h3>
+              <p>The design explores monthly, weekly, and exact-date selection, alongside a checkbox list and a calendar grid.</p>
+              <p class="card-note">Unavailable dates stay identified in text, not colour alone.</p>
+            </article>
+            <article class="approach-card">
+              <span class="card-index">C</span>
+              <h3>Results that keep their context</h3>
+              <p>Applied filters and a result count help explain what the search found. “Modify filters” and “New search” give people a way back without repeating the whole task.</p>
+              <p class="card-note">A live result count would need to be connected and tested in implementation.</p>
+            </article>
+          </div>
+
+          <div class="timeline" aria-labelledby="timeline-title">
+            <div class="timeline-heading">
+              <p class="eyebrow eyebrow-dark">A process of iteration</p>
+              <h3 id="timeline-title">What changed as the project developed</h3>
+            </div>
+            <ol class="timeline-list">
+              <li><span class="timeline-step">01</span><div><h4>Start with the catalogue</h4><p>Early screens established the visual direction for browsing, equipment details, and borrowing.</p></div></li>
+              <li><span class="timeline-step">02</span><div><h4>Explore the filtering problem</h4><p>Several filter concepts were developed, then combined into simple and advanced search options after client feedback.</p></div></li>
+              <li><span class="timeline-step">03</span><div><h4>Offer alternatives for dates</h4><p>Further feedback led to more ways to select dates, including a week view, month grid, and vertical list.</p></div></li>
+              <li><span class="timeline-step">04</span><div><h4>Make the content concrete</h4><p>Example equipment details helped shape realistic result cards and individual product-information screens.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section accessibility-section" id="accessibility" aria-labelledby="accessibility-title">
+        <div class="page-width accessibility-grid">
+          <div class="section-heading accessibility-intro">
+            <p class="eyebrow">03 / Accessibility</p>
+            <h2 id="accessibility-title">Access belongs in the structure.</h2>
+            <p class="section-lede">Accessibility shaped the content order, choices, and feedback—not only the visual style.</p>
+            <p>The design was informed by WCAG 2.2, accessibility resources, and conversations with the project’s client and collaborators. These are prototype decisions and intentions; they are not a claim of tested WCAG conformance.</p>
+          </div>
+          <div class="accessibility-list">
+            <article class="access-item"><span class="access-icon" aria-hidden="true">01</span><div><h3>Clear orientation</h3><p>Consistent navigation, a skip link, descriptive headings, and an understandable reading order.</p></div></article>
+            <article class="access-item"><span class="access-icon" aria-hidden="true">02</span><div><h3>Choice and flexibility</h3><p>Simple or advanced search, plus several ways to select a date range.</p></div></article>
+            <article class="access-item"><span class="access-icon" aria-hidden="true">03</span><div><h3>Feedback people can act on</h3><p>Forms explain what needs attention and how to fix it; a request summary supports review before submission.</p></div></article>
+            <article class="access-item"><span class="access-icon" aria-hidden="true">04</span><div><h3>Readable, calm layouts</h3><p>Clear sections, generous spacing, legible text, contrast, and visible keyboard focus help people scan and move through the interface.</p></div></article>
+            <article class="access-item"><span class="access-icon" aria-hidden="true">05</span><div><h3>Information in more than one form</h3><p>Equipment pages make room for written instructions and, where the organization has appropriate content, LSQ information.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section outcome-section" aria-labelledby="outcome-title">
+        <div class="page-width outcome-grid">
+          <div>
+            <p class="eyebrow eyebrow-dark">04 / Outcome</p>
+            <h2 id="outcome-title">A connected prototype—and a clear next step.</h2>
+            <p class="section-lede">The Figma project brings the catalogue, filter choices, date-selection alternatives, results, equipment details, and request flow into one design system.</p>
+            <a class="button button-dark" href="https://www.figma.com/design/qxAIqVMeLf6JPPc4wyaHo4/CART484?node-id=2530-2431" target="_blank" rel="noreferrer">View the final Figma project <span aria-hidden="true">↗</span></a>
+          </div>
+          <aside class="next-card" id="next-steps" aria-labelledby="next-title">
+            <p class="eyebrow eyebrow-dark">Beyond the prototype</p>
+            <h3 id="next-title">What a real service would still need</h3>
+            <ul>
+              <li>Verified equipment and availability data</li>
+              <li>A secure, working request process</li>
+              <li>Keyboard and screen-reader testing with users</li>
+              <li>Permission for any images or identifying details published</li>
+            </ul>
+            <p class="next-note">This page documents the design project. It does not accept loans or show live inventory.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="closing-section" aria-labelledby="closing-title">
+        <div class="page-width closing-inner">
+          <p class="eyebrow">A practice to carry forward</p>
+          <h2 id="closing-title">Design for different ways of seeing, reading, moving, and deciding.</h2>
+          <p>Universal design is an ongoing practice: listen, make choices visible, and keep learning from the people who will use the work.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width footer-inner">
+        <p>Inclusive equipment catalogue · Final project documentation</p>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
