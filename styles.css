@@ -119,6 +119,8 @@ h1 span { color: var(--mint); }
 .project-section { background: var(--white); }
 .project-grid { display: grid; grid-template-columns: minmax(260px, .85fr) minmax(0, 1.15fr); gap: clamp(3rem, 8vw, 8rem); }
 .project-copy > p { max-width: 66ch; color: var(--muted); }
+.project-copy > .project-credits { margin: 1.5rem 0 0; padding: 1rem 1.1rem; border-left: 4px solid var(--violet); background: #f5f4ff; color: var(--ink); line-height: 1.8; }
+.project-credits strong { color: var(--violet-dark); }
 .project-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; margin-top: 2rem; }
 .project-facts div { min-height: 120px; display: flex; flex-direction: column; justify-content: space-between; gap: 1.1rem; padding: 1rem; border: 1px solid var(--line); border-radius: 10px; background: #fbfbfe; font-size: .9rem; font-weight: 700; line-height: 1.35; }
 .fact-number { color: var(--violet-dark); font-size: .82rem; font-weight: 900; letter-spacing: .08em; }
